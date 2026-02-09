@@ -1,0 +1,143 @@
+2026-02-08 21:00:36 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:00:36 | select * from users where id='2977'
+2026-02-08 21:00:36 | select * from requestsLog where requestId = '2977_1770577236361_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71' and requestId != ''
+2026-02-08 21:00:36 | delete from requestsLog where datetime < '2026-02-08 20:00:00'
+2026-02-08 21:00:36 | insert into requestsLog (requestId, datetime) values ('2977_1770577236361_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 21:00:36 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:00:36 | select * from users where id='2977'
+2026-02-08 21:00:36 | select * from domains where id=526
+2026-02-08 21:00:36 | select isSuper from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:00:36 | replace into usedFeatures (userId, isSuper, featureId, lastUsedAt) values (2977, 0, 203, now())
+2026-02-08 21:00:37 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:00:37 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:00:37 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:00:37 | select * from users where id='2977'
+2026-02-08 21:00:37 | select * from domains where id=526
+2026-02-08 21:00:37 | truncate staticPagesCache
+2026-02-08 21:00:37 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:00:37 | select * from users where id='2977'
+2026-02-08 21:00:37 | select id, domainId from features_utf8 where concat(commandsFile,'.php') = 'commands_shopVariations.php' and (domainId = 0 or domainId = '526')
+2026-02-08 21:00:37 | select count(*) from usersFeatures where userId = 2977 and featureId = 203
+2026-02-08 21:00:37 | delete from requestsLog where datetime < '2026-02-08 20:00:00'
+2026-02-08 21:00:37 | insert into requestsLog (requestId, datetime) values ('2977_1770577236663_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 21:00:37 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:00:37 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:00:37 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:00:37 | select * from users where id='2977'
+2026-02-08 21:00:37 | select * from domains where id=526
+2026-02-08 21:00:37 | truncate staticPagesCache
+2026-02-08 21:00:37 | select count(*) from shopVariations, shopVariations_byLang, shopVariationsGroups
+					where shopVariations.id = shopVariations_byLang.variationId and language = 'HEB'
+					and   shopVariations.type = 'public'
+					and   shopVariations.groupId = shopVariationsGroups.id  
+					order by shopVariations.groupId, shopVariations.id desc
+2026-02-08 21:00:37 | select shopVariations.*, shopVariations_byLang.*, shopVariationsGroups.name as groupName from shopVariations, shopVariations_byLang, shopVariationsGroups
+					where shopVariations.id = shopVariations_byLang.variationId and language = 'HEB'
+					and   shopVariations.type = 'public'
+					and   shopVariations.groupId = shopVariationsGroups.id  
+					order by shopVariations.groupId, shopVariations.id desc
+2026-02-08 21:00:37 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:00:37 | select * from users where id='2977'
+2026-02-08 21:00:37 | select * from domains where id=526
+2026-02-08 21:00:37 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:00:37 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:00:37 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:00:37 | select * from users where id='2977'
+2026-02-08 21:00:37 | select * from domains where id=526
+2026-02-08 21:00:37 | truncate staticPagesCache
+2026-02-08 21:00:37 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:00:37 | select * from users where id='2977'
+2026-02-08 21:00:37 | select id, domainId from features_utf8 where concat(commandsFile,'.php') = 'commands_shopVariations.php' and (domainId = 0 or domainId = '526')
+2026-02-08 21:00:37 | select count(*) from usersFeatures where userId = 2977 and featureId = 203
+2026-02-08 21:00:37 | delete from requestsLog where datetime < '2026-02-08 20:00:00'
+2026-02-08 21:00:37 | insert into requestsLog (requestId, datetime) values ('2977_1770577236662_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 21:00:37 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:00:37 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:00:37 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:00:37 | select * from users where id='2977'
+2026-02-08 21:00:37 | select * from domains where id=526
+2026-02-08 21:00:37 | truncate staticPagesCache
+2026-02-08 21:00:37 | select count(*) from shopVariationsGroups
+2026-02-08 21:00:37 | select * from shopVariationsGroups
+2026-02-08 19:12:06 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 19:12:06 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 19:12:06 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 19:12:06 | select * from users where id='2977'
+2026-02-08 19:12:06 | select * from domains where id=526
+2026-02-08 19:12:06 | select * from plugins where domainId=526 order by id
+2026-02-08 19:12:06 | truncate staticPagesCache
+2026-02-08 19:12:06 | select langs from globalParms
+2026-02-08 19:12:06 | show table status
+2026-02-08 19:12:06 | set names 'utf8'
+2026-02-08 19:12:06 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 19:12:06 | select * from users where id='2977'
+2026-02-08 19:12:06 | select isSuper from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 19:12:06 | set names 'latin1'
+2026-02-08 19:12:06 | select * from users where id = 2977
+2026-02-08 19:12:06 | set names 'utf8'
+2026-02-08 19:12:06 | select features_utf8.*, featuresGroups_utf8.subDirectory as groupName, 
+			   features_utf8.description as featureText
+		from (usedFeatures, features_utf8)
+		left join featuresGroups_utf8 on featuresGroups_utf8.id = features_utf8.groupId
+		where features_utf8.id = usedFeatures.featureId and userId = 2977 and isSuper = 0
+	   	order by usedFeatures.lastUsedAt desc limit 10
+2026-02-08 19:12:06 | select features_utf8.*, featuresGroups_utf8.subDirectory as groupName, 
+			   features_utf8.description as featureText,
+			   featuresGroups_utf8.description as groupText, usersFeatures.handleFile as userHandleFile
+		from featuresGroups_utf8, features_utf8, usersFeatures
+		where featuresGroups_utf8.id = features_utf8.groupId
+		and   features_utf8.id = usersFeatures.featureId
+		and   usersFeatures.userId = 2977
+		and   showInMenu = 1
+		order by featuresGroups_utf8.pos, features_utf8.pos
+2026-02-08 21:12:08 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:12:08 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:12:08 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:12:08 | select * from users where id='2977'
+2026-02-08 21:12:08 | select * from domains where id=526
+2026-02-08 21:12:08 | truncate staticPagesCache
+2026-02-08 21:12:08 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:12:08 | select * from users where id='2977'
+2026-02-08 21:12:08 | select id, domainId from features_utf8 where concat(commandsFile,'.php') = 'commands_shopVariations.php' and (domainId = 0 or domainId = '526')
+2026-02-08 21:12:08 | select count(*) from usersFeatures where userId = 2977 and featureId = 203
+2026-02-08 21:12:08 | delete from requestsLog where datetime < '2026-02-08 20:12:00'
+2026-02-08 21:12:08 | insert into requestsLog (requestId, datetime) values ('2977_1770577928180_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 21:12:08 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:12:08 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:12:08 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:12:08 | select * from users where id='2977'
+2026-02-08 21:12:08 | select * from domains where id=526
+2026-02-08 21:12:08 | truncate staticPagesCache
+2026-02-08 21:12:08 | select count(*) from shopVariationsGroups
+2026-02-08 21:12:08 | select * from shopVariationsGroups
+2026-02-08 21:12:08 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:12:08 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:12:08 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:12:08 | select * from users where id='2977'
+2026-02-08 21:12:08 | select * from domains where id=526
+2026-02-08 21:12:08 | truncate staticPagesCache
+2026-02-08 21:12:08 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:12:08 | select * from users where id='2977'
+2026-02-08 21:12:08 | select id, domainId from features_utf8 where concat(commandsFile,'.php') = 'commands_shopVariations.php' and (domainId = 0 or domainId = '526')
+2026-02-08 21:12:08 | select count(*) from usersFeatures where userId = 2977 and featureId = 203
+2026-02-08 21:12:08 | delete from requestsLog where datetime < '2026-02-08 20:12:00'
+2026-02-08 21:12:08 | insert into requestsLog (requestId, datetime) values ('2977_1770577928181_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 21:12:08 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:12:08 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:12:08 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:12:08 | select * from users where id='2977'
+2026-02-08 21:12:08 | select * from domains where id=526
+2026-02-08 21:12:08 | truncate staticPagesCache
+2026-02-08 21:12:08 | select count(*) from shopVariations, shopVariations_byLang, shopVariationsGroups
+					where shopVariations.id = shopVariations_byLang.variationId and language = 'HEB'
+					and   shopVariations.type = 'public'
+					and   shopVariations.groupId = shopVariationsGroups.id  
+					order by shopVariations.groupId, shopVariations.id desc
+2026-02-08 21:12:08 | select shopVariations.*, shopVariations_byLang.*, shopVariationsGroups.name as groupName from shopVariations, shopVariations_byLang, shopVariationsGroups
+					where shopVariations.id = shopVariations_byLang.variationId and language = 'HEB'
+					and   shopVariations.type = 'public'
+					and   shopVariations.groupId = shopVariationsGroups.id  
+					order by shopVariations.groupId, shopVariations.id desc
+2026-02-08 21:12:08 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:12:08 | select * from users where id='2977'
+2026-02-08 21:12:08 | select * from domains where id=526

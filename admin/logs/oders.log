@@ -1,0 +1,234 @@
+2026-02-08 21:20:47 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:47 | select * from users where id='2977'
+2026-02-08 21:20:47 | select * from requestsLog where requestId = '2977_1770578447085_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71' and requestId != ''
+2026-02-08 21:20:47 | delete from requestsLog where datetime < '2026-02-08 20:20:00'
+2026-02-08 21:20:47 | insert into requestsLog (requestId, datetime) values ('2977_1770578447085_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 21:20:47 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:47 | select * from users where id='2977'
+2026-02-08 21:20:47 | select * from domains where id=526
+2026-02-08 21:20:47 | select isSuper from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:47 | replace into usedFeatures (userId, isSuper, featureId, lastUsedAt) values (2977, 0, 25, now())
+2026-02-08 21:20:47 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:47 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:47 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:47 | select * from users where id='2977'
+2026-02-08 21:20:47 | select * from domains where id=526
+2026-02-08 21:20:47 | truncate staticPagesCache
+2026-02-08 21:20:47 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:47 | select * from users where id='2977'
+2026-02-08 21:20:47 | select id, domainId from features_utf8 where concat(commandsFile,'.php') = 'commands_shop.php' and (domainId = 0 or domainId = '526')
+2026-02-08 21:20:47 | select count(*) from usersFeatures where userId = 2977 and featureId = 19
+2026-02-08 21:20:47 | delete from requestsLog where datetime < '2026-02-08 20:20:00'
+2026-02-08 21:20:47 | insert into requestsLog (requestId, datetime) values ('2977_1770578447478_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 21:20:47 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:47 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:47 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:47 | select * from users where id='2977'
+2026-02-08 21:20:47 | select * from domains where id=526
+2026-02-08 21:20:47 | truncate staticPagesCache
+2026-02-08 21:20:47 | select checkOrderPageId from shopConfig
+2026-02-08 21:20:47 | select count(*) from orders where orderType='product' 
+2026-02-08 21:20:47 | select orderNumber, checkOrderCode, status, orderDatetime, suppliedDatetime,
+						   orderFirstName, orderLastName
+					from orders
+					where orderType='product' 
+					order by orderNumber desc  limit 0,500 
+2026-02-08 21:20:47 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:47 | select * from users where id='2977'
+2026-02-08 21:20:47 | select * from domains where id=526
+2026-02-08 21:20:51 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:51 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:51 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:51 | select * from users where id='2977'
+2026-02-08 21:20:51 | select * from domains where id=526
+2026-02-08 21:20:51 | truncate staticPagesCache
+2026-02-08 21:20:51 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:51 | select * from users where id='2977'
+2026-02-08 21:20:51 | select id, domainId from features_utf8 where concat(commandsFile,'.php') = 'commands_shop.php' and (domainId = 0 or domainId = '526')
+2026-02-08 21:20:51 | select count(*) from usersFeatures where userId = 2977 and featureId = 19
+2026-02-08 21:20:51 | delete from requestsLog where datetime < '2026-02-08 20:20:00'
+2026-02-08 21:20:51 | insert into requestsLog (requestId, datetime) values ('2977_1770578451250_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 21:20:51 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:51 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:51 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:51 | select * from users where id='2977'
+2026-02-08 21:20:51 | select * from domains where id=526
+2026-02-08 21:20:51 | truncate staticPagesCache
+2026-02-08 21:20:51 | select checkOrderPageId from shopConfig
+2026-02-08 21:20:51 | select count(*) from orders where orderType='product'  and status = '1' 
+2026-02-08 21:20:51 | select orderNumber, checkOrderCode, status, orderDatetime, suppliedDatetime,
+						   orderFirstName, orderLastName
+					from orders
+					where orderType='product'  and status = '1' 
+					order by orderNumber desc  limit 0,500 
+2026-02-08 21:20:51 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:51 | select * from users where id='2977'
+2026-02-08 21:20:51 | select * from domains where id=526
+2026-02-08 21:20:54 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:54 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:54 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:54 | select * from users where id='2977'
+2026-02-08 21:20:54 | select * from domains where id=526
+2026-02-08 21:20:54 | truncate staticPagesCache
+2026-02-08 21:20:54 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:54 | select * from users where id='2977'
+2026-02-08 21:20:54 | select id, domainId from features_utf8 where concat(commandsFile,'.php') = 'commands_shop.php' and (domainId = 0 or domainId = '526')
+2026-02-08 21:20:54 | select count(*) from usersFeatures where userId = 2977 and featureId = 19
+2026-02-08 21:20:54 | delete from requestsLog where datetime < '2026-02-08 20:20:00'
+2026-02-08 21:20:54 | insert into requestsLog (requestId, datetime) values ('2977_1770578454253_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 21:20:54 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:54 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:54 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:54 | select * from users where id='2977'
+2026-02-08 21:20:54 | select * from domains where id=526
+2026-02-08 21:20:54 | truncate staticPagesCache
+2026-02-08 21:20:54 | select checkOrderPageId from shopConfig
+2026-02-08 21:20:54 | select count(*) from orders where orderType='product'  and status = '2' 
+2026-02-08 21:20:54 | select orderNumber, checkOrderCode, status, orderDatetime, suppliedDatetime,
+						   orderFirstName, orderLastName
+					from orders
+					where orderType='product'  and status = '2' 
+					order by orderNumber desc  limit 0,500 
+2026-02-08 21:20:54 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:54 | select * from users where id='2977'
+2026-02-08 21:20:54 | select * from domains where id=526
+2026-02-08 21:20:57 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:57 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:57 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:57 | select * from users where id='2977'
+2026-02-08 21:20:57 | select * from domains where id=526
+2026-02-08 21:20:57 | truncate staticPagesCache
+2026-02-08 21:20:57 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:57 | select * from users where id='2977'
+2026-02-08 21:20:57 | select id, domainId from features_utf8 where concat(commandsFile,'.php') = 'commands_shop.php' and (domainId = 0 or domainId = '526')
+2026-02-08 21:20:57 | select count(*) from usersFeatures where userId = 2977 and featureId = 19
+2026-02-08 21:20:57 | delete from requestsLog where datetime < '2026-02-08 20:20:00'
+2026-02-08 21:20:57 | insert into requestsLog (requestId, datetime) values ('2977_1770578456757_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 21:20:57 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:57 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:57 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:57 | select * from users where id='2977'
+2026-02-08 21:20:57 | select * from domains where id=526
+2026-02-08 21:20:57 | truncate staticPagesCache
+2026-02-08 21:20:57 | select checkOrderPageId from shopConfig
+2026-02-08 21:20:57 | select count(*) from orders where orderType='product'  and status = '3' 
+2026-02-08 21:20:57 | select orderNumber, checkOrderCode, status, orderDatetime, suppliedDatetime,
+						   orderFirstName, orderLastName
+					from orders
+					where orderType='product'  and status = '3' 
+					order by orderNumber desc  limit 0,500 
+2026-02-08 21:20:57 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:57 | select * from users where id='2977'
+2026-02-08 21:20:57 | select * from domains where id=526
+2026-02-08 21:20:58 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:58 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:58 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:58 | select * from users where id='2977'
+2026-02-08 21:20:58 | select * from domains where id=526
+2026-02-08 21:20:58 | truncate staticPagesCache
+2026-02-08 21:20:58 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:58 | select * from users where id='2977'
+2026-02-08 21:20:58 | select id, domainId from features_utf8 where concat(commandsFile,'.php') = 'commands_shop.php' and (domainId = 0 or domainId = '526')
+2026-02-08 21:20:58 | select count(*) from usersFeatures where userId = 2977 and featureId = 19
+2026-02-08 21:20:58 | delete from requestsLog where datetime < '2026-02-08 20:20:00'
+2026-02-08 21:20:58 | insert into requestsLog (requestId, datetime) values ('2977_1770578458503_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 21:20:58 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:58 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:58 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:58 | select * from users where id='2977'
+2026-02-08 21:20:58 | select * from domains where id=526
+2026-02-08 21:20:58 | truncate staticPagesCache
+2026-02-08 21:20:58 | select checkOrderPageId from shopConfig
+2026-02-08 21:20:58 | select count(*) from orders where orderType='product'  and status = '4' 
+2026-02-08 21:20:58 | select orderNumber, checkOrderCode, status, orderDatetime, suppliedDatetime,
+						   orderFirstName, orderLastName
+					from orders
+					where orderType='product'  and status = '4' 
+					order by orderNumber desc  limit 0,500 
+2026-02-08 21:20:58 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:20:58 | select * from users where id='2977'
+2026-02-08 21:20:58 | select * from domains where id=526
+2026-02-08 21:21:00 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:00 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:00 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:00 | select * from users where id='2977'
+2026-02-08 21:21:00 | select * from domains where id=526
+2026-02-08 21:21:00 | truncate staticPagesCache
+2026-02-08 21:21:00 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:00 | select * from users where id='2977'
+2026-02-08 21:21:00 | select id, domainId from features_utf8 where concat(commandsFile,'.php') = 'commands_shop.php' and (domainId = 0 or domainId = '526')
+2026-02-08 21:21:00 | select count(*) from usersFeatures where userId = 2977 and featureId = 19
+2026-02-08 21:21:00 | delete from requestsLog where datetime < '2026-02-08 20:21:00'
+2026-02-08 21:21:00 | insert into requestsLog (requestId, datetime) values ('2977_1770578460203_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 21:21:00 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:00 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:00 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:00 | select * from users where id='2977'
+2026-02-08 21:21:00 | select * from domains where id=526
+2026-02-08 21:21:00 | truncate staticPagesCache
+2026-02-08 21:21:00 | select checkOrderPageId from shopConfig
+2026-02-08 21:21:00 | select count(*) from orders where orderType='product'  and status = '5' 
+2026-02-08 21:21:00 | select orderNumber, checkOrderCode, status, orderDatetime, suppliedDatetime,
+						   orderFirstName, orderLastName
+					from orders
+					where orderType='product'  and status = '5' 
+					order by orderNumber desc  limit 0,500 
+2026-02-08 21:21:00 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:00 | select * from users where id='2977'
+2026-02-08 21:21:00 | select * from domains where id=526
+2026-02-08 21:21:02 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:02 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:02 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:02 | select * from users where id='2977'
+2026-02-08 21:21:02 | select * from domains where id=526
+2026-02-08 21:21:02 | truncate staticPagesCache
+2026-02-08 21:21:02 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:02 | select * from users where id='2977'
+2026-02-08 21:21:02 | select id, domainId from features_utf8 where concat(commandsFile,'.php') = 'commands_shop.php' and (domainId = 0 or domainId = '526')
+2026-02-08 21:21:02 | select count(*) from usersFeatures where userId = 2977 and featureId = 19
+2026-02-08 21:21:02 | delete from requestsLog where datetime < '2026-02-08 20:21:00'
+2026-02-08 21:21:02 | insert into requestsLog (requestId, datetime) values ('2977_1770578462325_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 21:21:02 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:02 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:02 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:02 | select * from users where id='2977'
+2026-02-08 21:21:02 | select * from domains where id=526
+2026-02-08 21:21:02 | truncate staticPagesCache
+2026-02-08 21:21:02 | select checkOrderPageId from shopConfig
+2026-02-08 21:21:02 | select count(*) from orders where orderType='product' 
+2026-02-08 21:21:02 | select orderNumber, checkOrderCode, status, orderDatetime, suppliedDatetime,
+						   orderFirstName, orderLastName
+					from orders
+					where orderType='product' 
+					order by orderNumber desc  limit 0,500 
+2026-02-08 21:21:02 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:02 | select * from users where id='2977'
+2026-02-08 21:21:02 | select * from domains where id=526
+2026-02-08 21:21:03 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:03 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:03 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:03 | select * from users where id='2977'
+2026-02-08 21:21:03 | select * from domains where id=526
+2026-02-08 21:21:03 | truncate staticPagesCache
+2026-02-08 21:21:03 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:03 | select * from users where id='2977'
+2026-02-08 21:21:03 | select id, domainId from features_utf8 where concat(commandsFile,'.php') = 'commands_shop.php' and (domainId = 0 or domainId = '526')
+2026-02-08 21:21:03 | select count(*) from usersFeatures where userId = 2977 and featureId = 19
+2026-02-08 21:21:03 | delete from requestsLog where datetime < '2026-02-08 20:21:00'
+2026-02-08 21:21:03 | insert into requestsLog (requestId, datetime) values ('2977_1770578463549_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 21:21:03 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:03 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:03 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:03 | select * from users where id='2977'
+2026-02-08 21:21:03 | select * from domains where id=526
+2026-02-08 21:21:03 | truncate staticPagesCache
+2026-02-08 21:21:03 | select checkOrderPageId from shopConfig
+2026-02-08 21:21:03 | select count(*) from orders where orderType='product' 
+2026-02-08 21:21:03 | select orderNumber, checkOrderCode, status, orderDatetime, suppliedDatetime,
+						   orderFirstName, orderLastName
+					from orders
+					where orderType='product' 
+					order by orderNumber desc  limit 0,500 
+2026-02-08 21:21:03 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 21:21:03 | select * from users where id='2977'
+2026-02-08 21:21:03 | select * from domains where id=526

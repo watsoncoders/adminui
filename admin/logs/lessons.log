@@ -1,0 +1,62 @@
+2026-02-08 20:45:08 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:45:08 | select * from users where id='2977'
+2026-02-08 20:45:08 | select * from requestsLog where requestId = '2977_1770576308501_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71' and requestId != ''
+2026-02-08 20:45:08 | delete from requestsLog where datetime < '2026-02-08 19:45:00'
+2026-02-08 20:45:08 | insert into requestsLog (requestId, datetime) values ('2977_1770576308501_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 20:45:08 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:45:08 | select * from users where id='2977'
+2026-02-08 20:45:08 | select * from domains where id=526
+2026-02-08 20:45:08 | select isSuper from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:45:08 | replace into usedFeatures (userId, isSuper, featureId, lastUsedAt) values (2977, 0, 454, now())
+2026-02-08 20:45:09 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:45:09 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:45:09 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:45:09 | select * from users where id='2977'
+2026-02-08 20:45:09 | select * from domains where id=526
+2026-02-08 20:45:09 | truncate staticPagesCache
+2026-02-08 20:45:09 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:45:09 | select * from users where id='2977'
+2026-02-08 20:45:09 | select id, domainId from features_utf8 where concat(commandsFile,'.php') = 'commands_israeliLecturers.php' and (domainId = 0 or domainId = '526')
+2026-02-08 20:45:09 | select count(*) from usersFeatures where userId = 2977 and featureId = 452
+2026-02-08 20:45:09 | delete from requestsLog where datetime < '2026-02-08 19:45:00'
+2026-02-08 20:45:09 | insert into requestsLog (requestId, datetime) values ('2977_1770576308729_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 20:45:09 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:45:09 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:45:09 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:45:09 | select * from users where id='2977'
+2026-02-08 20:45:09 | select * from domains where id=526
+2026-02-08 20:45:09 | truncate staticPagesCache
+2026-02-08 20:45:09 | select israeli_lecturers.*, pages_byLang.isReady
+		   			from (israeli_lecturers, pages_byLang) 
+					where israeli_lecturers.pageId = pages_byLang.pageId
+					 order by title, lastname, firstname asc
+2026-02-08 20:45:09 | select israeli_lecturers.*, pages_byLang.isReady
+		   			from (israeli_lecturers, pages_byLang) 
+					where israeli_lecturers.pageId = pages_byLang.pageId
+					 order by title, lastname, firstname asc
+2026-02-08 20:45:09 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:45:09 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:45:09 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:45:09 | select * from users where id='2977'
+2026-02-08 20:45:09 | select * from domains where id=526
+2026-02-08 20:45:09 | truncate staticPagesCache
+2026-02-08 20:45:09 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:45:09 | select * from users where id='2977'
+2026-02-08 20:45:09 | select id, domainId from features_utf8 where concat(commandsFile,'.php') = 'commands_israeliLessons.php' and (domainId = 0 or domainId = '526')
+2026-02-08 20:45:09 | select count(*) from usersFeatures where userId = 2977 and featureId = 454
+2026-02-08 20:45:09 | delete from requestsLog where datetime < '2026-02-08 19:45:00'
+2026-02-08 20:45:09 | insert into requestsLog (requestId, datetime) values ('2977_1770576308854_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 20:45:09 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:45:09 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:45:09 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:45:09 | select * from users where id='2977'
+2026-02-08 20:45:09 | select * from domains where id=526
+2026-02-08 20:45:09 | truncate staticPagesCache
+2026-02-08 20:45:09 | select israeli_lessons.*, israeli_lessons.title as lessonTitle, israeli_lecturers.*
+				   from (israeli_lessons) 
+				   left join israeli_lecturers on israeli_lecturers.pageId = israeli_lessons.lecturerId 
+				   where 1  order by id asc
+2026-02-08 20:45:09 | select israeli_lessons.*, israeli_lessons.title as lessonTitle, israeli_lecturers.*
+				   from (israeli_lessons) 
+				   left join israeli_lecturers on israeli_lecturers.pageId = israeli_lessons.lecturerId 
+				   where 1  order by id asc limit 0,500 

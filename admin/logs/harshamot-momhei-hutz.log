@@ -1,0 +1,239 @@
+2026-02-08 20:55:18 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:18 | select * from users where id='2977'
+2026-02-08 20:55:18 | select * from requestsLog where requestId = '2977_1770576917960_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71' and requestId != ''
+2026-02-08 20:55:18 | delete from requestsLog where datetime < '2026-02-08 19:55:00'
+2026-02-08 20:55:18 | insert into requestsLog (requestId, datetime) values ('2977_1770576917960_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 20:55:18 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:18 | select * from users where id='2977'
+2026-02-08 20:55:18 | select * from domains where id=526
+2026-02-08 20:55:18 | select isSuper from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:18 | replace into usedFeatures (userId, isSuper, featureId, lastUsedAt) values (2977, 0, 468, now())
+2026-02-08 20:55:18 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:18 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:18 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:18 | select * from users where id='2977'
+2026-02-08 20:55:18 | select * from domains where id=526
+2026-02-08 20:55:18 | truncate staticPagesCache
+2026-02-08 20:55:18 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:18 | select * from users where id='2977'
+2026-02-08 20:55:18 | select id, domainId from features_utf8 where concat(commandsFile,'.php') = 'commands_israeliProfileUpdates.php' and (domainId = 0 or domainId = '526')
+2026-02-08 20:55:18 | select count(*) from usersFeatures where userId = 2977 and featureId = 467
+2026-02-08 20:55:18 | delete from requestsLog where datetime < '2026-02-08 19:55:00'
+2026-02-08 20:55:18 | insert into requestsLog (requestId, datetime) values ('2977_1770576918171_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 20:55:18 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:18 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:18 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:18 | select * from users where id='2977'
+2026-02-08 20:55:18 | select * from domains where id=526
+2026-02-08 20:55:18 | truncate staticPagesCache
+2026-02-08 20:55:18 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:18 | select * from users where id='2977'
+2026-02-08 20:55:18 | select * from domains where id=526
+2026-02-08 20:55:18 | select clubMembers.*, clubMembers.id as memberId, israeli_experts.*, israeli_profileUpdates.* from (israeli_profileUpdates, clubMembers, israeli_experts) 
+					where israeli_profileUpdates.memberId = clubMembers.id
+					and   israeli_profileUpdates.memberId = israeli_experts.memberId
+					 and israeli_profileUpdates.isNew = 1 and extraData3 = '' and clubMembers.status = 'new' and israeli_profileUpdates.isDeleted = 0  order by insertTime desc
+2026-02-08 20:55:18 | select clubMembers.*, clubMembers.id as memberId, israeli_experts.*, israeli_profileUpdates.* from (israeli_profileUpdates, clubMembers, israeli_experts) 
+					where israeli_profileUpdates.memberId = clubMembers.id
+					and   israeli_profileUpdates.memberId = israeli_experts.memberId
+					 and israeli_profileUpdates.isNew = 1 and extraData3 = '' and clubMembers.status = 'new' and israeli_profileUpdates.isDeleted = 0  order by insertTime desc limit 0,500 
+2026-02-08 20:55:23 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:23 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:23 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:23 | select * from users where id='2977'
+2026-02-08 20:55:23 | select * from domains where id=526
+2026-02-08 20:55:23 | truncate staticPagesCache
+2026-02-08 20:55:23 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:23 | select * from users where id='2977'
+2026-02-08 20:55:23 | select id, domainId from features_utf8 where concat(commandsFile,'.php') = 'commands_israeliProfileUpdates.php' and (domainId = 0 or domainId = '526')
+2026-02-08 20:55:23 | select count(*) from usersFeatures where userId = 2977 and featureId = 467
+2026-02-08 20:55:23 | delete from requestsLog where datetime < '2026-02-08 19:55:00'
+2026-02-08 20:55:23 | insert into requestsLog (requestId, datetime) values ('2977_1770576923562_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 20:55:23 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:23 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:23 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:23 | select * from users where id='2977'
+2026-02-08 20:55:23 | select * from domains where id=526
+2026-02-08 20:55:23 | truncate staticPagesCache
+2026-02-08 20:55:23 | select israeli_profileUpdates.*, firstname, lastname 
+				   from   israeli_profileUpdates, clubMembers
+			 	   where clubMembers.id = memberId and israeli_profileUpdates.id = 349751
+2026-02-08 20:55:23 | select * from clubMembers, israeli_experts where id = memberId and id = 5552
+2026-02-08 20:55:23 | select categoriesItems.categoryId, name, pos from categoriesItems
+					   left join categories_byLang on categoriesItems.categoryId = categories_byLang.categoryId and language = 'HEB'
+					   where itemId = 5552 and type = 'specific'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '254'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '253'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '3'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '265'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '253'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '3'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '270'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '253'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '3'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '274'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '253'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '3'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '277'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '253'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '3'
+2026-02-08 20:55:23 | select categories_byLang.categoryId, name from categories
+			   left join categories_byLang on categories_byLang.categoryId = categories.id and language = 'HEB'
+			   where id in (254,265,270,274,277) and type = 'specific'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '254'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '253'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '3'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '265'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '253'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '3'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '270'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '253'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '3'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '274'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '253'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '3'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '277'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '253'
+2026-02-08 20:55:23 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '3'
+2026-02-08 20:55:28 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:28 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:28 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:28 | select * from users where id='2977'
+2026-02-08 20:55:28 | select * from domains where id=526
+2026-02-08 20:55:28 | truncate staticPagesCache
+2026-02-08 20:55:28 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:28 | select * from users where id='2977'
+2026-02-08 20:55:28 | select id, domainId from features_utf8 where concat(commandsFile,'.php') = 'commands_israeliProfileUpdates.php' and (domainId = 0 or domainId = '526')
+2026-02-08 20:55:28 | select count(*) from usersFeatures where userId = 2977 and featureId = 467
+2026-02-08 20:55:28 | delete from requestsLog where datetime < '2026-02-08 19:55:00'
+2026-02-08 20:55:28 | insert into requestsLog (requestId, datetime) values ('2977_1770576928380_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 20:55:28 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:28 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:28 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:55:28 | select * from users where id='2977'
+2026-02-08 20:55:28 | select * from domains where id=526
+2026-02-08 20:55:28 | truncate staticPagesCache
+2026-02-08 20:55:28 | select israeli_profileUpdates.*, firstname, lastname 
+				   from   israeli_profileUpdates, clubMembers
+			 	   where clubMembers.id = memberId and israeli_profileUpdates.id = 349748
+2026-02-08 20:55:28 | select * from clubMembers, israeli_experts where id = memberId and id = 5551
+2026-02-08 20:55:28 | select categoriesItems.categoryId, name, pos from categoriesItems
+					   left join categories_byLang on categoriesItems.categoryId = categories_byLang.categoryId and language = 'HEB'
+					   where itemId = 5551 and type = 'specific'
+2026-02-08 20:55:28 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '197'
+2026-02-08 20:55:28 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '191'
+2026-02-08 20:55:28 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '3'
+2026-02-08 20:55:28 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '214'
+2026-02-08 20:55:28 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '191'
+2026-02-08 20:55:28 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '3'
+2026-02-08 20:55:28 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '872'
+2026-02-08 20:55:28 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '191'
+2026-02-08 20:55:28 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '3'
+2026-02-08 20:55:28 | select categories_byLang.categoryId, name from categories
+			   left join categories_byLang on categories_byLang.categoryId = categories.id and language = 'HEB'
+			   where id in (197,214,872) and type = 'specific'
+2026-02-08 20:55:28 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '197'
+2026-02-08 20:55:28 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '191'
+2026-02-08 20:55:28 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '3'
+2026-02-08 20:55:28 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '214'
+2026-02-08 20:55:28 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '191'
+2026-02-08 20:55:28 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '3'
+2026-02-08 20:55:28 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '872'
+2026-02-08 20:55:28 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '191'
+2026-02-08 20:55:28 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '3'

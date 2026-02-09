@@ -1,0 +1,85 @@
+2026-02-08 20:54:41 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:54:41 | select * from users where id='2977'
+2026-02-08 20:54:41 | select * from requestsLog where requestId = '2977_1770576881392_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71' and requestId != ''
+2026-02-08 20:54:41 | delete from requestsLog where datetime < '2026-02-08 19:54:00'
+2026-02-08 20:54:41 | insert into requestsLog (requestId, datetime) values ('2977_1770576881392_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 20:54:41 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:54:41 | select * from users where id='2977'
+2026-02-08 20:54:41 | select * from domains where id=526
+2026-02-08 20:54:41 | select isSuper from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:54:41 | replace into usedFeatures (userId, isSuper, featureId, lastUsedAt) values (2977, 0, 467, now())
+2026-02-08 20:54:42 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:54:42 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:54:42 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:54:42 | select * from users where id='2977'
+2026-02-08 20:54:42 | select * from domains where id=526
+2026-02-08 20:54:42 | truncate staticPagesCache
+2026-02-08 20:54:42 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:54:42 | select * from users where id='2977'
+2026-02-08 20:54:42 | select id, domainId from features_utf8 where concat(commandsFile,'.php') = 'commands_israeliProfileUpdates.php' and (domainId = 0 or domainId = '526')
+2026-02-08 20:54:42 | select count(*) from usersFeatures where userId = 2977 and featureId = 467
+2026-02-08 20:54:42 | delete from requestsLog where datetime < '2026-02-08 19:54:00'
+2026-02-08 20:54:42 | insert into requestsLog (requestId, datetime) values ('2977_1770576881756_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 20:54:42 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:54:42 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:54:42 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:54:42 | select * from users where id='2977'
+2026-02-08 20:54:42 | select * from domains where id=526
+2026-02-08 20:54:42 | truncate staticPagesCache
+2026-02-08 20:54:42 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:54:42 | select * from users where id='2977'
+2026-02-08 20:54:42 | select * from domains where id=526
+2026-02-08 20:54:42 | select clubMembers.*, clubMembers.id as memberId, israeli_experts.*, israeli_profileUpdates.* from (israeli_profileUpdates, clubMembers, israeli_experts) 
+					where israeli_profileUpdates.memberId = clubMembers.id
+					and   israeli_profileUpdates.memberId = israeli_experts.memberId
+					 and israeli_profileUpdates.isNew = 0 and israeli_profileUpdates.isDeleted = 0  order by insertTime desc
+2026-02-08 20:54:42 | select clubMembers.*, clubMembers.id as memberId, israeli_experts.*, israeli_profileUpdates.* from (israeli_profileUpdates, clubMembers, israeli_experts) 
+					where israeli_profileUpdates.memberId = clubMembers.id
+					and   israeli_profileUpdates.memberId = israeli_experts.memberId
+					 and israeli_profileUpdates.isNew = 0 and israeli_profileUpdates.isDeleted = 0  order by insertTime desc limit 0,500 
+2026-02-08 20:54:44 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:54:44 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:54:44 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:54:44 | select * from users where id='2977'
+2026-02-08 20:54:44 | select * from domains where id=526
+2026-02-08 20:54:44 | truncate staticPagesCache
+2026-02-08 20:54:44 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:54:44 | select * from users where id='2977'
+2026-02-08 20:54:44 | select id, domainId from features_utf8 where concat(commandsFile,'.php') = 'commands_israeliProfileUpdates.php' and (domainId = 0 or domainId = '526')
+2026-02-08 20:54:44 | select count(*) from usersFeatures where userId = 2977 and featureId = 467
+2026-02-08 20:54:44 | delete from requestsLog where datetime < '2026-02-08 19:54:00'
+2026-02-08 20:54:44 | insert into requestsLog (requestId, datetime) values ('2977_1770576884416_CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71', now())
+2026-02-08 20:54:44 | select creationTime from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:54:44 | update sessions set creationTime = now() where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:54:44 | select memberId from sessions where code='CQ9K3T2FRAN7RFLTJ9WNLP4GB5F0P2PPRXEU0TW41ABYB6F71'
+2026-02-08 20:54:44 | select * from users where id='2977'
+2026-02-08 20:54:44 | select * from domains where id=526
+2026-02-08 20:54:44 | truncate staticPagesCache
+2026-02-08 20:54:44 | select israeli_profileUpdates.*, firstname, lastname 
+				   from   israeli_profileUpdates, clubMembers
+			 	   where clubMembers.id = memberId and israeli_profileUpdates.id = 349782
+2026-02-08 20:54:44 | select * from clubMembers, israeli_experts where id = memberId and id = 5397
+2026-02-08 20:54:44 | select categoriesItems.categoryId, name, pos from categoriesItems
+					   left join categories_byLang on categoriesItems.categoryId = categories_byLang.categoryId and language = 'HEB'
+					   where itemId = 5397 and type = 'specific'
+2026-02-08 20:54:44 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '247'
+2026-02-08 20:54:44 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '191'
+2026-02-08 20:54:44 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '3'
+2026-02-08 20:54:44 | select categories_byLang.categoryId, name from categories
+			   left join categories_byLang on categories_byLang.categoryId = categories.id and language = 'HEB'
+			   where id in (247) and type = 'specific'
+2026-02-08 20:54:44 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '247'
+2026-02-08 20:54:44 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '191'
+2026-02-08 20:54:44 | select parentId, name from categories
+			   left join categories_byLang on id = categoryId and language = 'HEB'
+			   where type = 'specific' and id = '3'
